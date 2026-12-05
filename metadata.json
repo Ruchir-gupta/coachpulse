@@ -1,0 +1,6 @@
+{
+  "name": "CoachPulse — Smart Test-to-Parent Report Engine",
+  "description": "Smart offline test marks to parent WhatsApp and PDF report card engine for coaching institutes and tuition teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
